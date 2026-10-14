@@ -1,7 +1,5 @@
-A dynamic, hands-on, detail-oriented, and highly analytical senior software engineer working on web applications and web infrastructure. I have been developing professionally for over 7 years but tinkering since a kid.
+Senior software engineer with 11 years of professional experience and a habit of tinkering since childhood. I work across the stack and like wearing multiple hats, but software engineering is where I am strongest.
 
-I can help everywhere in the stack and I love wearing multiple hats to an extent. Although, I do think my strongest skills are in software engineering.
+Most of my roles have used agile processes with JIRA. I am PSM I certified from scrum.org.
 
-Most of my positions utilized agile-like development processes using JIRA. I am also PSM I certified from scrum.org.
-
-A day in my life may consist of adding an API endpoint, enhancing front-end features, dockerizing an application, database design, setting up a build or deployment plan.
+A typical day can mean adding an API endpoint, improving front-end features, dockerizing an application, designing a database or setting up a build and deployment plan.
