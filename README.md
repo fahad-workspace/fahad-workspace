@@ -1,5 +1,1 @@
-Senior software engineer with 11 years of professional experience and a habit of tinkering since childhood. I work across the stack and like wearing multiple hats, but software engineering is where I am strongest.
-
-Most of my roles have used agile processes with JIRA. I am PSM I certified from scrum.org.
-
-A typical day can mean adding an API endpoint, improving front-end features, dockerizing an application, designing a database or setting up a build and deployment plan.
+AI-first engineering leader with 12+ years of experience building distributed backend and full-stack systems across fintech and insurance. Uses Claude Code daily and builds agent-driven delivery workflows that take Jira stories to reviewed pull requests, with plan review, code review, automated quality gates, and human approval before merge. Ships production LLM features with guardrails, including tool-calling assistants and validated AI-written summaries. Deep foundation in Go, Java, Spring Boot, AWS, Kubernetes, and PostgreSQL, with end-to-end ownership from design to production.
